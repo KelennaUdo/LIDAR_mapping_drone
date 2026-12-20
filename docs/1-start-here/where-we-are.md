@@ -16,8 +16,8 @@ when you stop.
 
 ## What has not been shown yet
 
-- **The drone flying itself.** An early version exists, but it never got past
-  take-off in the simulator. See [the self-flying attempt](../3-under-the-hood/self-flying-attempt.md).
+- **The drone flying itself.** A first version stopped during take-off, so this
+  is being rebuilt from scratch. See [what happened](../3-under-the-hood/self-flying-attempt.md).
 - **Fixing the map after a long flight.** The map can correct itself when the
   drone returns to a place it knows. We have seen this over a short stretch, but
   have not tested it on a long loop.
@@ -49,7 +49,6 @@ Each stage of the project has its own Git branch.
 | Branch | What it holds |
 | --- | --- |
 | `main` | The working mapping project |
-| `feature/3d-navigation` | The self-flying attempt. On December 19, 2026 it was only on Kelenna's computer, not on GitHub |
 | `feature/telemetry-sensors` | The earlier X3 drone with a home-made flight controller |
 
 The other `feature/` branches are older steps on the way to `main`.
