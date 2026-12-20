@@ -42,15 +42,21 @@ For step 2, start from
 It already takes off, hovers and lands. [Flying from code](../2-the-parts/5-flying-from-code.md)
 explains it.
 
-## Where the older work is
+## The branches so far
 
-Each stage of the project has its own Git branch.
+Each stage of the project was built on its own Git branch. Most branches started
+from the end of the one before, so the work forms one line that leads to `main`.
 
-| Branch | What it holds |
-| --- | --- |
-| `main` | The working mapping project |
-| `feature/telemetry-sensors` | The earlier X3 drone with a home-made flight controller |
+![Every branch from June to December 2026, and what each one added](../diagrams/22-git-branches.svg)
 
-The other `feature/` branches are older steps on the way to `main`.
+| If you want to | Use this branch | Because |
+| --- | --- | --- |
+| Run or read the project | `main` | It has all the finished work |
+| Build something new | A new branch made from `main` | `main` keeps working while you experiment |
+| See the older X3 drone and its home-made flight controller | `feature/telemetry-sensors` | It is the last branch before the switch to PX4 |
+
+The other branches show where each stage ended. They do not need to be merged.
+`feature/3d-navigation` is the only one whose work is not in `main`, because
+[navigation is being rebuilt from scratch](../3-under-the-hood/3-self-flying-attempt.md).
 
 **Next:** [Fly it](3-fly-it.md)
