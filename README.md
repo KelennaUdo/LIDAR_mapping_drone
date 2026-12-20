@@ -1,74 +1,119 @@
 # LiDAR Mapping Drone
 
-A simulated drone flies around a room, looks at it with a 3D laser scanner
-(a **LiDAR**), and builds a 3D map while it flies.
-
-![A drone flies, its laser looks around, and a 3D map appears](docs/diagrams/01-the-idea.svg)
-
-Here it is working:
+A simulated drone that builds a 3D map of a room while it flies, using only a
+laser scanner (a **LiDAR**) to work out where it is.
 
 ![Live 3D mapping demo](docs/media/live_3d_slam_demo.gif)
 
-## Where the project is
+The project runs entirely in simulation. It uses PX4, the same autopilot
+software that flies real drones, together with ROS 2 and Gazebo.
 
-The drone can map. The next goal is for it to fly itself.
+## How it works
+
+![A drone flies, its laser looks around, and a 3D map appears](docs/diagrams/01-the-idea.svg)
+
+1. **The drone flies** through a simulated room, controlled from the keyboard.
+2. **The laser scans** the room ten times a second.
+3. **KISS-ICP compares each scan with recent scans** to work out how far the
+   drone moved.
+4. **RTAB-Map uses that movement** to add each scan to the map in the right
+   place. When it recognises somewhere it has already mapped, it corrects the
+   map.
+5. **The finished map is saved** and can be opened again later.
+
+![The whole system](docs/diagrams/04-the-system.svg)
+
+## Results
+
+![The finished 3D map of the room](docs/images/rtabmap_assembled_map.png)
+
+- The whole system runs live, from flight to finished map, with one command.
+- KISS-ICP's position was compared with PX4's own estimate over a three-minute
+  flight. The two typically differed by **0.13 m** (RMSE). PX4's position is also
+  an estimate, so this shows agreement rather than exact accuracy.
+  [See the comparison](docs/2-the-parts/motion-tracking.md#can-we-trust-it).
+
+## Project status
+
+Mapping works. The next goal is for the drone to fly itself to a chosen point
+while avoiding obstacles.
 
 ![Mapping works, flying itself is next](docs/diagrams/02-where-we-are.svg)
 
-## Start here
+An early self-flying version was tested but did not get past take-off.
+[What was learned from it](docs/3-under-the-hood/self-flying-attempt.md).
 
-Been away for a while? Read these three, in order. They take about five
-minutes each.
+## Built with
 
-1. [How it works](docs/1-start-here/how-it-works.md): the whole project in a few pictures.
-2. [Where we are](docs/1-start-here/where-we-are.md): what works, what doesn't, and what to do next.
-3. [Fly it](docs/1-start-here/fly-it.md): start the simulator and make a map.
+| Tool | What it does here |
+| --- | --- |
+| [PX4](https://px4.io) v1.17.0 | Flies the drone |
+| [Gazebo](https://gazebosim.org) Harmonic | Simulates the drone, the room and the laser |
+| [ROS 2](https://docs.ros.org) Lyrical | Passes data between the programs |
+| [KISS-ICP](https://github.com/PRBonn/kiss-icp) v1.3.0 | Tracks the drone's movement from the laser scans |
+| [RTAB-Map](https://introlab.github.io/rtabmap/) | Builds, corrects and saves the map |
+| Docker | Runs PX4 and Gazebo on Ubuntu 24.04 |
 
-You can stop there. Open the rest only when you need it.
+The code in this repository connects these tools. It includes the launcher, the
+simulated room, the drone model with its laser, the mapping settings, and two
+C++ programs that fly the drone.
 
-## Go deeper when you need to
+## Run it
+
+This project was built for one computer, so it does not install in one step. It
+needs Ubuntu 26.04, ROS 2 Lyrical, Docker and an NVIDIA graphics card. The
+scripts also expect PX4 to be stored on an external drive.
+
+- **Setting it up for the first time:** [Rebuild from scratch](docs/3-under-the-hood/rebuild-from-scratch.md)
+- **Already set up:** [Fly it](docs/1-start-here/fly-it.md)
+
+## Guides
+
+The guides come in three levels, from simple to detailed.
 
 ![Choose a level depending on what you need](docs/diagrams/03-which-guide.svg)
 
-### Level 2: understand one part
+**Level 1: the overview**
 
-| Guide | The question it answers |
-| --- | --- |
-| [Simulator and drone](docs/2-the-parts/simulator-and-drone.md) | What is the drone flying in, and what keeps it steady? |
-| [Laser scanner](docs/2-the-parts/laser-scanner.md) | How does the drone see the room? |
-| [Motion tracking](docs/2-the-parts/motion-tracking.md) | How does it know how far it has moved? |
-| [Map building](docs/2-the-parts/map-building.md) | How do scans become a map I can open later? |
-| [Flying from code](docs/2-the-parts/flying-from-code.md) | How does a program tell the drone where to go? |
+- [How it works](docs/1-start-here/how-it-works.md): the full explanation, step by step
+- [Where we are](docs/1-start-here/where-we-are.md): what works and what comes next
+- [Fly it](docs/1-start-here/fly-it.md): start the simulator and make a map
 
-### Level 3: change it or fix it
+**Level 2: one part at a time**
 
-| Guide | Open it when |
-| --- | --- |
-| [What the launcher does](docs/3-under-the-hood/launcher.md) | You want to change how things start, or find a log |
-| [Topics and frames](docs/3-under-the-hood/topics-and-frames.md) | You are writing code that reads or sends data |
-| [The self-flying attempt](docs/3-under-the-hood/self-flying-attempt.md) | You are ready to work on navigation |
-| [Rebuild from scratch](docs/3-under-the-hood/rebuild-from-scratch.md) | You have a new computer or a new drive |
+- [Simulator and drone](docs/2-the-parts/simulator-and-drone.md): what the drone flies in and what controls it
+- [Laser scanner](docs/2-the-parts/laser-scanner.md): how the drone measures the room
+- [Motion tracking](docs/2-the-parts/motion-tracking.md): how it knows how far it has moved
+- [Map building](docs/2-the-parts/map-building.md): how scans become a map
+- [Flying from code](docs/2-the-parts/flying-from-code.md): how a program controls the drone
 
-### Look things up
+**Level 3: the full detail**
 
-- [Commands](docs/reference/commands.md): Git, Docker, ROS 2 and the drive.
-- [Troubleshooting](docs/reference/troubleshooting.md): what to check when something fails.
-- [Lessons learned](docs/reference/lessons-learned.md): why the project is built this way.
+- [What the launcher does](docs/3-under-the-hood/launcher.md)
+- [Topics and frames](docs/3-under-the-hood/topics-and-frames.md)
+- [The self-flying attempt](docs/3-under-the-hood/self-flying-attempt.md)
+- [Rebuild from scratch](docs/3-under-the-hood/rebuild-from-scratch.md)
 
-## What is in this folder
+**Reference**
 
-| Folder | What it holds |
+- [Commands](docs/reference/commands.md)
+- [Troubleshooting](docs/reference/troubleshooting.md)
+- [Lessons learned](docs/reference/lessons-learned.md): the decisions behind the project
+
+## Repository layout
+
+| Folder | Contents |
 | --- | --- |
 | `src/px4_sitl_bringup` | The launcher, the room, the drone model and the mapping settings |
-| `src/px4_offboard_control` | Two small programs that fly the drone |
-| `scripts` | The helper that connects the Seagate drive |
-| `tools/odometry_comparison` | A tool that [checks the motion tracking](tools/odometry_comparison/README.md) |
-| `docker/px4` | The file that defines the Docker image PX4 runs in |
-| `docs` | These guides |
+| `src/px4_offboard_control` | Two C++ programs that fly the drone |
+| `scripts` | A helper that connects the external drive |
+| `tools/odometry_comparison` | A tool that [compares KISS-ICP with PX4](tools/odometry_comparison/README.md) |
+| `docker/px4` | The Docker image definition |
+| `docs` | The guides |
 
-## Credits
+## Credits and license
 
 Music in the full demo video: **Reach The Top** by Shane Ivers,
 [Silverman Sound](https://www.silvermansound.com), CC BY 4.0.
 
-The code is under the [MIT License](LICENSE).
+The code is released under the [MIT License](LICENSE).

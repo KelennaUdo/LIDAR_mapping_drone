@@ -21,7 +21,7 @@
 <text x="750.0" y="100.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">live, and saved</text>
 <polyline points="750,118 750,142 120,142 120,178" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
 <rect x="330" y="129" width="220" height="27" rx="13" fill="#2F6DB5"/>
-<text x="440" y="148" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">You are here</text>
+<text x="440" y="148" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Current stage</text>
 <text x="150" y="172" font-size="15" font-weight="600" fill="#1F2429" text-anchor="start">Next: the drone flies itself</text>
 <rect x="30" y="184" width="180" height="62" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="120.0" y="211.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">Pick a spot</text>

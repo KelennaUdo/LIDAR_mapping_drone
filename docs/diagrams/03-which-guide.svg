@@ -10,7 +10,7 @@
 <polyline points="440,96 730,96 730,116" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
 <rect x="30" y="118" width="240" height="58" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
 <text x="150.0" y="143.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">Level 1</text>
-<text x="150.0" y="162.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">I forgot what this is</text>
+<text x="150.0" y="162.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">I am new, or coming back</text>
 <polyline points="150,178 150,200" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
 <rect x="30" y="202" width="240" height="190" rx="12" fill="#FFFFFF" stroke="#2E7D4F" stroke-width="1.5"/>
 <text x="52" y="232" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• How it works</text>
