@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">Checking the movement tracker</title>
+<desc id="d">KISS-ICP and PX4 each estimate the same flight in different ways and a tool compares the two.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="238" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="24" y="82" width="150" height="70" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="99.0" y="121.5" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">One flight</text>
+<rect x="224" y="24" width="190" height="64" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="319.0" y="60.5" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">Laser scans</text>
+<rect x="224" y="146" width="190" height="64" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="319.0" y="182.5" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">PX4 motion sensors</text>
+<polyline points="176,104 198,104 198,56 220,56" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="176,130 198,130 198,178 220,178" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="460" y="24" width="190" height="64" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="555.0" y="52.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">KISS-ICP</text>
+<text x="555.0" y="71.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">its answer</text>
+<rect x="460" y="146" width="190" height="64" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="555.0" y="174.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">PX4</text>
+<text x="555.0" y="193.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">its answer</text>
+<polyline points="416,56 456,56" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="416,178 456,178" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="700" y="82" width="156" height="70" rx="10" fill="#F0EBFA" stroke="#6B4FB0" stroke-width="1.5"/>
+<text x="778.0" y="113.0" font-size="15" font-weight="600" fill="#46327A" text-anchor="middle">Compare</text>
+<text x="778.0" y="132.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">typically 0.13 m apart</text>
+<polyline points="652,56 778,56 778,79" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="652,178 778,178 778,155" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">Order for rebuilding the setup</title>
+<desc id="d">Install host tools, create the drive workspace, get PX4, build the Docker image, build the helper tools, then build this project.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="248" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="30" y="30" width="250" height="72" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="155.0" y="62.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">1. Computer</text>
+<text x="155.0" y="81.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">Ubuntu, ROS 2, Docker, GPU</text>
+<polyline points="282,66 311,66" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="315" y="30" width="250" height="72" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="440.0" y="62.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">2. Drive</text>
+<text x="440.0" y="81.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">make /mnt/px4-workspace</text>
+<polyline points="567,66 596,66" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="600" y="30" width="250" height="72" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="725.0" y="62.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">3. PX4</text>
+<text x="725.0" y="81.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">download v1.17.0</text>
+<rect x="30" y="140" width="250" height="72" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="155.0" y="172.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">4. Docker image</text>
+<text x="155.0" y="191.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">about what PX4 needs</text>
+<polyline points="282,176 311,176" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="315" y="140" width="250" height="72" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="440.0" y="172.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">5. Helper tools</text>
+<text x="440.0" y="191.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">DDS Agent, px4_msgs, KISS</text>
+<polyline points="567,176 596,176" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="600" y="140" width="250" height="72" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="725.0" y="172.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">6. This project</text>
+<text x="725.0" y="191.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">build with colcon</text>
+<polyline points="725,104 725,120 155,120 155,137" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+</svg>

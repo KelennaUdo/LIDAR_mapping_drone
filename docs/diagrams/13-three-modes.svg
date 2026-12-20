@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">Three ways to start</title>
+<desc id="d">simulation flies and shows raw scans. odometry adds KISS-ICP movement tracking. slam adds KISS-ICP and RTAB-Map map building.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="328" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="30" y="24" width="250" height="58" rx="10" fill="#F0EBFA" stroke="#6B4FB0" stroke-width="1.5"/>
+<text x="155.0" y="49.0" font-size="15" font-weight="600" fill="#46327A" text-anchor="middle">simulation</text>
+<text x="155.0" y="68.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">just fly and see the scans</text>
+<polyline points="155,84 155,104" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="108" width="250" height="48" rx="10" fill="none" stroke="#D0D7DE" stroke-dasharray="4 4"/>
+<text x="155" y="137" font-size="13" font-weight="400" fill="#8A929C" text-anchor="middle">not started</text>
+<rect x="30" y="166" width="250" height="48" rx="10" fill="none" stroke="#D0D7DE" stroke-dasharray="4 4"/>
+<text x="155" y="195" font-size="13" font-weight="400" fill="#8A929C" text-anchor="middle">not started</text>
+<rect x="30" y="224" width="250" height="60" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="155.0" y="250.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">The basics</text>
+<text x="155.0" y="269.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">PX4, Gazebo, bridge, RViz, QGC</text>
+<rect x="315" y="24" width="250" height="58" rx="10" fill="#F0EBFA" stroke="#6B4FB0" stroke-width="1.5"/>
+<text x="440.0" y="49.0" font-size="15" font-weight="600" fill="#46327A" text-anchor="middle">odometry</text>
+<text x="440.0" y="68.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">also track movement</text>
+<polyline points="440,84 440,104" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="315" y="108" width="250" height="48" rx="10" fill="none" stroke="#D0D7DE" stroke-dasharray="4 4"/>
+<text x="440" y="137" font-size="13" font-weight="400" fill="#8A929C" text-anchor="middle">not started</text>
+<rect x="315" y="166" width="250" height="48" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="440.0" y="194.5" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">KISS-ICP</text>
+<rect x="315" y="224" width="250" height="60" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="440.0" y="250.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">The basics</text>
+<text x="440.0" y="269.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">PX4, Gazebo, bridge, RViz, QGC</text>
+<rect x="600" y="24" width="250" height="58" rx="10" fill="#F0EBFA" stroke="#6B4FB0" stroke-width="1.5"/>
+<text x="725.0" y="49.0" font-size="15" font-weight="600" fill="#46327A" text-anchor="middle">slam</text>
+<text x="725.0" y="68.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">also build and save the map</text>
+<polyline points="725,84 725,104" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="600" y="108" width="250" height="48" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="725.0" y="136.5" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">RTAB-Map</text>
+<rect x="600" y="166" width="250" height="48" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="725.0" y="194.5" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">KISS-ICP</text>
+<rect x="600" y="224" width="250" height="60" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="725.0" y="250.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">The basics</text>
+<text x="725.0" y="269.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">PX4, Gazebo, bridge, RViz, QGC</text>
+<text x="440" y="312" font-size="13.5" font-weight="400" fill="#4A525B" text-anchor="middle">With no mode given, the launcher picks odometry. Type slam when you want a map.</text>
+</svg>

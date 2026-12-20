@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">Where the project is</title>
+<desc id="d">Mapping works. Picking a spot, planning a route and flying there by itself are still to do.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="298" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<text x="30" y="38" font-size="15" font-weight="600" fill="#1F2429" text-anchor="start">Finished: the drone can map</text>
+<rect x="30" y="54" width="180" height="62" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="120.0" y="81.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">Fly</text>
+<text x="120.0" y="100.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">in simulation</text>
+<polyline points="212,85 237,85" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240" y="54" width="180" height="62" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="330.0" y="81.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">Scan</text>
+<text x="330.0" y="100.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">3D laser</text>
+<polyline points="422,85 447,85" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="54" width="180" height="62" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="540.0" y="81.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">Track movement</text>
+<text x="540.0" y="100.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">from the scans</text>
+<polyline points="632,85 657,85" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="660" y="54" width="180" height="62" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="750.0" y="81.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">Build the map</text>
+<text x="750.0" y="100.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">live, and saved</text>
+<polyline points="750,118 750,142 120,142 120,178" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="129" width="220" height="27" rx="13" fill="#2F6DB5"/>
+<text x="440" y="148" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">You are here</text>
+<text x="150" y="172" font-size="15" font-weight="600" fill="#1F2429" text-anchor="start">Next: the drone flies itself</text>
+<rect x="30" y="184" width="180" height="62" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="120.0" y="211.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">Pick a spot</text>
+<text x="120.0" y="230.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">you choose where</text>
+<polyline points="212,215 237,215" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240" y="184" width="180" height="62" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="330.0" y="211.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">Plan a safe route</text>
+<text x="330.0" y="230.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">around obstacles</text>
+<polyline points="422,215 447,215" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="184" width="180" height="62" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="540.0" y="211.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">Fly the route</text>
+<text x="540.0" y="230.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">with nobody steering</text>
+<polyline points="632,215 657,215" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="660" y="184" width="180" height="62" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="750.0" y="211.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">Hover there</text>
+<text x="750.0" y="230.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">and wait</text>
+<rect x="30" y="266" width="16" height="16" rx="4" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="54" y="279" font-size="13" font-weight="400" fill="#4A525B" text-anchor="start">Works today</text>
+<rect x="149.2" y="266" width="16" height="16" rx="4" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5"/>
+<text x="173.2" y="279" font-size="13" font-weight="400" fill="#4A525B" text-anchor="start">Still to build</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">Coordinate frames by mode</title>
+<desc id="d">In slam mode the chain is map to odom_lidar to lidar_link. In the other modes Gazebo supplies world to base_link to lidar_link, and odometry mode adds odom_lidar.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="358" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="24" y="24" width="400" height="312" rx="14" fill="none" stroke="#AEB6BF" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="40" y="48" font-size="14" font-weight="600" fill="#4A525B" text-anchor="start">slam mode: worked out from the laser</text>
+<rect x="456" y="24" width="400" height="312" rx="14" fill="none" stroke="#AEB6BF" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="472" y="48" font-size="14" font-weight="600" fill="#4A525B" text-anchor="start">simulation and odometry: from Gazebo</text>
+<rect x="54" y="62" width="220" height="58" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="164.0" y="87.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">map</text>
+<text x="164.0" y="106.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the room, corrected</text>
+<rect x="54" y="154" width="220" height="58" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="164.0" y="179.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">odom_lidar</text>
+<text x="164.0" y="198.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the room, as KISS-ICP sees it</text>
+<polyline points="164,122 164,151" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="54" y="246" width="220" height="58" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="164.0" y="271.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">lidar_link</text>
+<text x="164.0" y="290.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the laser</text>
+<polyline points="164,214 164,243" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="176" y="140" font-size="13" font-weight="600" fill="#4A525B" text-anchor="start">RTAB-Map</text>
+<text x="176" y="232" font-size="13" font-weight="600" fill="#4A525B" text-anchor="start">KISS-ICP</text>
+<rect x="476" y="62" width="200" height="58" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="576.0" y="87.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">world</text>
+<text x="576.0" y="106.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the true Gazebo room</text>
+<rect x="476" y="154" width="200" height="58" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="576.0" y="179.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">base_link</text>
+<text x="576.0" y="198.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the drone body</text>
+<polyline points="576,122 576,151" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="476" y="246" width="200" height="58" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="576.0" y="271.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">lidar_link</text>
+<text x="576.0" y="290.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the laser</text>
+<polyline points="576,214 576,243" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="588" y="140" font-size="13" font-weight="600" fill="#4A525B" text-anchor="start">x500_tf_bridge</text>
+<text x="588" y="232" font-size="13" font-weight="600" fill="#4A525B" text-anchor="start">x500_tf_bridge</text>
+<rect x="716" y="246" width="124" height="58" rx="10" fill="#F0EBFA" stroke="#6B4FB0" stroke-width="1.5"/>
+<text x="778.0" y="271.0" font-size="15" font-weight="600" fill="#46327A" text-anchor="middle">odom_lidar</text>
+<text x="778.0" y="290.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">odometry only</text>
+<polyline points="678,275 713,275" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="778" y="326" font-size="12.5" font-weight="400" fill="#4A525B" text-anchor="middle">from KISS-ICP</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">How movement is tracked</title>
+<desc id="d">Each new scan is slid until it lines up with recent scans. The amount of sliding is how far the drone moved.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="298" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="24" y="24" width="264" height="200" rx="12" fill="#F7F9FB" stroke="#D0D7DE"/>
+<text x="156" y="252" font-size="15" font-weight="600" fill="#1F2429" text-anchor="middle">1. A new scan arrives</text>
+<rect x="308" y="24" width="264" height="200" rx="12" fill="#F7F9FB" stroke="#D0D7DE"/>
+<text x="440" y="252" font-size="15" font-weight="600" fill="#1F2429" text-anchor="middle">2. Slide it until it lines up</text>
+<rect x="592" y="24" width="264" height="200" rx="12" fill="#F7F9FB" stroke="#D0D7DE"/>
+<text x="724" y="252" font-size="15" font-weight="600" fill="#1F2429" text-anchor="middle">3. The slide = the movement</text>
+<circle cx="80" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="100" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="120" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="140" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="160" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="180" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="200" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="220" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="220" cy="96" r="4.5" fill="#8A929C"/>
+<circle cx="220" cy="116" r="4.5" fill="#8A929C"/>
+<circle cx="220" cy="136" r="4.5" fill="#8A929C"/>
+<circle cx="220" cy="156" r="4.5" fill="#8A929C"/>
+<circle cx="170" cy="126" r="4.5" fill="#8A929C"/>
+<circle cx="170" cy="141" r="4.5" fill="#8A929C"/>
+<circle cx="80" cy="96" r="4.5" fill="#8A929C"/>
+<circle cx="80" cy="116" r="4.5" fill="#8A929C"/>
+<circle cx="80" cy="136" r="4.5" fill="#8A929C"/>
+<circle cx="80" cy="156" r="4.5" fill="#8A929C"/>
+<circle cx="110" cy="76" r="4.5" fill="#2F6DB5"/>
+<circle cx="130" cy="76" r="4.5" fill="#2F6DB5"/>
+<circle cx="150" cy="76" r="4.5" fill="#2F6DB5"/>
+<circle cx="170" cy="76" r="4.5" fill="#2F6DB5"/>
+<circle cx="190" cy="76" r="4.5" fill="#2F6DB5"/>
+<circle cx="210" cy="76" r="4.5" fill="#2F6DB5"/>
+<circle cx="230" cy="76" r="4.5" fill="#2F6DB5"/>
+<circle cx="250" cy="76" r="4.5" fill="#2F6DB5"/>
+<circle cx="250" cy="96" r="4.5" fill="#2F6DB5"/>
+<circle cx="250" cy="116" r="4.5" fill="#2F6DB5"/>
+<circle cx="250" cy="136" r="4.5" fill="#2F6DB5"/>
+<circle cx="250" cy="156" r="4.5" fill="#2F6DB5"/>
+<circle cx="200" cy="126" r="4.5" fill="#2F6DB5"/>
+<circle cx="200" cy="141" r="4.5" fill="#2F6DB5"/>
+<circle cx="110" cy="96" r="4.5" fill="#2F6DB5"/>
+<circle cx="110" cy="116" r="4.5" fill="#2F6DB5"/>
+<circle cx="110" cy="136" r="4.5" fill="#2F6DB5"/>
+<circle cx="110" cy="156" r="4.5" fill="#2F6DB5"/>
+<circle cx="370" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="390" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="410" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="430" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="450" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="470" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="490" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="510" cy="76" r="4.5" fill="#8A929C"/>
+<circle cx="510" cy="96" r="4.5" fill="#8A929C"/>
+<circle cx="510" cy="116" r="4.5" fill="#8A929C"/>
+<circle cx="510" cy="136" r="4.5" fill="#8A929C"/>
+<circle cx="510" cy="156" r="4.5" fill="#8A929C"/>
+<circle cx="460" cy="126" r="4.5" fill="#8A929C"/>
+<circle cx="460" cy="141" r="4.5" fill="#8A929C"/>
+<circle cx="370" cy="96" r="4.5" fill="#8A929C"/>
+<circle cx="370" cy="116" r="4.5" fill="#8A929C"/>
+<circle cx="370" cy="136" r="4.5" fill="#8A929C"/>
+<circle cx="370" cy="156" r="4.5" fill="#8A929C"/>
+<circle cx="370" cy="76" r="7.5" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+<circle cx="410" cy="76" r="7.5" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+<circle cx="450" cy="76" r="7.5" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+<circle cx="490" cy="76" r="7.5" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+<circle cx="510" cy="96" r="7.5" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+<circle cx="510" cy="136" r="7.5" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+<circle cx="460" cy="126" r="7.5" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+<circle cx="370" cy="116" r="7.5" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+<circle cx="370" cy="156" r="7.5" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+<g transform="translate(655 150) scale(0.8)" stroke="#2B3138" stroke-width="3" fill="none" stroke-linecap="round"><path d="M-34 -8L34 -8M-34 -8V-16M34 -8V-16M-14 10L-20 22M14 10L20 22"/><rect x="-16" y="-14" width="32" height="24" rx="6" fill="#E7F0FB"/><ellipse cx="-34" cy="-18" rx="18" ry="3.5" fill="#CBD5DF"/><ellipse cx="34" cy="-18" rx="18" ry="3.5" fill="#CBD5DF"/><rect x="-7" y="-24" width="14" height="10" rx="3" fill="#B83A3A" stroke="none"/></g>
+<g transform="translate(790 110) scale(0.8)" stroke="#2B3138" stroke-width="3" fill="none" stroke-linecap="round"><path d="M-34 -8L34 -8M-34 -8V-16M34 -8V-16M-14 10L-20 22M14 10L20 22"/><rect x="-16" y="-14" width="32" height="24" rx="6" fill="#E7F0FB"/><ellipse cx="-34" cy="-18" rx="18" ry="3.5" fill="#CBD5DF"/><ellipse cx="34" cy="-18" rx="18" ry="3.5" fill="#CBD5DF"/><rect x="-7" y="-24" width="14" height="10" rx="3" fill="#B83A3A" stroke="none"/></g>
+<polyline points="690,140 752,120" fill="none" stroke="#2E7D4F" stroke-width="2" marker-end="url(#a)"/>
+<text x="440" y="280" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">Grey: recent scans it remembers.  Blue: the new scan.</text>
+</svg>

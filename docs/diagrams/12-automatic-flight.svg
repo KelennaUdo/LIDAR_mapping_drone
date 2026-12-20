@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">What offboard_control does</title>
+<desc id="d">It sends targets for one second, asks to arm, keeps sending until time is up, then lands.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="398" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="30" y="30" width="220" height="64" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="140.0" y="58.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Program starts</text>
+<text x="140.0" y="77.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">target: 2 m above the start</text>
+<polyline points="252,62 300,62" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="304" y="30" width="250" height="64" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="429.0" y="58.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">Send &quot;I am here&quot; and target</text>
+<text x="429.0" y="77.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">10 times a second</text>
+<polyline points="556,62 604,62" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<polygon points="720,20.0 833.0,62 720,104.0 607.0,62" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="720" y="58" font-size="14" font-weight="600" fill="#1D4A80" text-anchor="middle">One second</text>
+<text x="720" y="76" font-size="14" font-weight="600" fill="#1D4A80" text-anchor="middle">of messages sent?</text>
+<polyline points="720,106 720,146" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="732" y="130" font-size="13" font-weight="600" fill="#4A525B" text-anchor="start">yes</text>
+<polyline points="720,19 720,12 429,12 429,27" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="612" y="28" font-size="13" font-weight="600" fill="#4A525B" text-anchor="middle">no, keep sending</text>
+<rect x="600" y="150" width="240" height="64" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="720.0" y="178.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">Ask PX4 for control</text>
+<text x="720.0" y="197.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">then switch the motors on</text>
+<polyline points="598,182 558,182" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="304" y="150" width="250" height="64" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="429.0" y="178.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">Climb and hover</text>
+<text x="429.0" y="197.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">keep sending the same target</text>
+<polyline points="429,216 429,250" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<polygon points="429,252.0 539.0,296 429,340.0 319.0,296" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="429" y="292" font-size="14" font-weight="600" fill="#1D4A80" text-anchor="middle">15 seconds</text>
+<text x="429" y="310" font-size="14" font-weight="600" fill="#1D4A80" text-anchor="middle">passed?</text>
+<polyline points="317,296 277,296 277,182 300,182" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="268" y="250" font-size="13" font-weight="600" fill="#4A525B" text-anchor="end">no</text>
+<polyline points="541,296 596,296" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="566" y="287" font-size="13" font-weight="600" fill="#4A525B" text-anchor="middle">yes</text>
+<rect x="600" y="264" width="240" height="64" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="720.0" y="292.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">Ask PX4 to land</text>
+<text x="720.0" y="311.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">and stop sending targets</text>
+<text x="440" y="376" font-size="13.5" font-weight="400" fill="#4A525B" text-anchor="middle">PX4 does the actual flying. The program only says where to be.</text>
+</svg>

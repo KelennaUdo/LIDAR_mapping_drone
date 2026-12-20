@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">The whole system</title>
+<desc id="d">PX4 flies a drone in Gazebo. The laser scan crosses a bridge into ROS 2, where KISS-ICP tracks movement and RTAB-Map builds the map.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="558" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="24" y="24" width="400" height="282" rx="14" fill="none" stroke="#AEB6BF" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="40" y="48" font-size="14" font-weight="600" fill="#4A525B" text-anchor="start">Inside Docker (a sealed box for the simulator)</text>
+<rect x="456" y="24" width="400" height="512" rx="14" fill="none" stroke="#AEB6BF" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="472" y="48" font-size="14" font-weight="600" fill="#4A525B" text-anchor="start">On your computer, connected by ROS 2</text>
+<rect x="24" y="318" width="400" height="218" rx="14" fill="none" stroke="#AEB6BF" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="40" y="342" font-size="14" font-weight="600" fill="#4A525B" text-anchor="start">What you get</text>
+<rect x="64" y="78" width="320" height="70" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="224.0" y="109.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">PX4</text>
+<text x="224.0" y="128.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the autopilot: keeps the drone steady</text>
+<rect x="64" y="218" width="320" height="70" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="224.0" y="249.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">Gazebo</text>
+<text x="224.0" y="268.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the pretend world, drone and laser</text>
+<polyline points="190,150 190,214" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="180" y="187" font-size="13" font-weight="400" fill="#4A525B" text-anchor="end">motor commands</text>
+<polyline points="258,216 258,152" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="268" y="187" font-size="13" font-weight="400" fill="#4A525B" text-anchor="start">sensor readings</text>
+<rect x="496" y="218" width="320" height="70" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="656.0" y="249.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Bridge</text>
+<text x="656.0" y="268.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">turns Gazebo scans into ROS 2 messages</text>
+<polyline points="386,253 492,253" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="440" y="243" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">scans</text>
+<rect x="496" y="78" width="320" height="70" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="656.0" y="109.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Keyboard or flight program</text>
+<text x="656.0" y="128.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">says where the drone should go</text>
+<polyline points="494,113 388,113" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="440" y="103" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">targets</text>
+<rect x="496" y="328" width="320" height="64" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="656.0" y="356.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">KISS-ICP</text>
+<text x="656.0" y="375.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">works out how the drone moved</text>
+<polyline points="656,290 656,324" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="496" y="432" width="320" height="74" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="656.0" y="465.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">RTAB-Map</text>
+<text x="656.0" y="484.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">builds the 3D map, saves it to a file</text>
+<polyline points="656,394 656,428" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="818,253 838,253 838,469 820,469" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="64" y="352" width="320" height="64" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="224.0" y="380.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">RViz</text>
+<text x="224.0" y="399.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the window where you watch the map</text>
+<rect x="64" y="432" width="320" height="74" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="224.0" y="465.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Saved map file</text>
+<text x="224.0" y="484.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">open it again any time</text>
+
+<polyline points="494,455 440,455 440,384 388,384" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="494,478 388,478" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+</svg>

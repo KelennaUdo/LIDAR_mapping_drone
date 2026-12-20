@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" width="880" height="600" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">The arena from above</title>
+<desc id="d">A 30 by 30 metre walled room with an inner room, an alcove, pillars, boxes and a low barrier, and a clear take-off spot in the middle.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="598" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="42.0" y="42.0" width="516.0" height="516.0" fill="#F7F9FB"/>
+<path d="M128.0 42.0V558.0M42.0 472.0H558.0" stroke="#E3E7EB"/>
+<path d="M214.0 42.0V558.0M42.0 386.0H558.0" stroke="#E3E7EB"/>
+<path d="M300.0 42.0V558.0M42.0 300.0H558.0" stroke="#E3E7EB"/>
+<path d="M386.0 42.0V558.0M42.0 214.0H558.0" stroke="#E3E7EB"/>
+<path d="M472.0 42.0V558.0M42.0 128.0H558.0" stroke="#E3E7EB"/>
+<rect x="42.0" y="38.6" width="516.0" height="6.9" fill="#5B6570"/>
+<rect x="42.0" y="554.6" width="516.0" height="6.9" fill="#5B6570"/>
+<rect x="554.6" y="42.0" width="6.9" height="516.0" fill="#5B6570"/>
+<rect x="38.6" y="42.0" width="6.9" height="516.0" fill="#5B6570"/>
+<rect x="386.0" y="134.0" width="103.2" height="5.2" fill="#2E7D4F"/>
+<rect x="386.0" y="254.4" width="103.2" height="5.2" fill="#2E7D4F"/>
+<rect x="486.6" y="136.6" width="5.2" height="120.4" fill="#2E7D4F"/>
+<rect x="383.4" y="136.6" width="5.2" height="43.0" fill="#2E7D4F"/>
+<rect x="383.4" y="214.0" width="5.2" height="43.0" fill="#2E7D4F"/>
+<rect x="91.0" y="179.6" width="5.2" height="103.2" fill="#2F6DB5"/>
+<rect x="93.6" y="177.0" width="68.8" height="5.2" fill="#2F6DB5"/>
+<rect x="93.6" y="280.2" width="68.8" height="5.2" fill="#2F6DB5"/>
+<rect x="257.0" y="433.3" width="86.0" height="8.6" fill="#B7791F"/>
+<rect x="407.5" y="407.5" width="25.8" height="25.8" fill="#6B4FB0"/>
+<rect x="451.4" y="451.4" width="41.3" height="41.3" fill="#6B4FB0"/>
+<circle cx="179.60000000000002" cy="420.4" r="12.899999999999999" fill="#6B4FB0"/>
+<circle cx="248.4" cy="128.0" r="10.319999999999999" fill="#6B4FB0"/>
+<circle cx="300" cy="300" r="25.799999999999997" fill="none" stroke="#B83A3A" stroke-width="3"/>
+<g transform="translate(300 304) scale(0.45)" stroke="#2B3138" stroke-width="3" fill="none" stroke-linecap="round"><path d="M-34 -8L34 -8M-34 -8V-16M34 -8V-16M-14 10L-20 22M14 10L20 22"/><rect x="-16" y="-14" width="32" height="24" rx="6" fill="#E7F0FB"/><ellipse cx="-34" cy="-18" rx="18" ry="3.5" fill="#CBD5DF"/><ellipse cx="34" cy="-18" rx="18" ry="3.5" fill="#CBD5DF"/><rect x="-7" y="-24" width="14" height="10" rx="3" fill="#B83A3A" stroke="none"/></g>
+<text x="300" y="346" font-size="13" font-weight="600" fill="#8A2424" text-anchor="middle">Take-off spot</text>
+<text x="437.6" y="196.8" font-size="13" font-weight="600" fill="#2B3138" text-anchor="middle">Inner room</text>
+<text x="134.88000000000002" y="234.64" font-size="13" font-weight="600" fill="#2B3138" text-anchor="middle">Alcove</text>
+<text x="300.0" y="465.12" font-size="13" font-weight="600" fill="#2B3138" text-anchor="middle">Low barrier (1 m high)</text>
+<text x="179.60000000000002" y="458.24" font-size="13" font-weight="600" fill="#2B3138" text-anchor="middle">Pillar</text>
+<text x="248.4" y="157.23999999999998" font-size="13" font-weight="600" fill="#2B3138" text-anchor="middle">Pillar</text>
+<text x="420.4" y="392.88" font-size="13" font-weight="600" fill="#2B3138" text-anchor="middle">Pillar</text>
+<text x="472.0" y="513.28" font-size="13" font-weight="600" fill="#2B3138" text-anchor="middle">Stacked boxes</text>
+<text x="592" y="70" font-size="15" font-weight="600" fill="#1F2429" text-anchor="start">Why it looks like this</text>
+<text x="592" y="98" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start">Every corner looks different, so the</text>
+<text x="592" y="119" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start">laser can tell one place from another.</text>
+<text x="592" y="140" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start"></text>
+<text x="592" y="161" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start">The inner room has a doorway and a</text>
+<text x="592" y="182" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start">space inside that is hidden from outside.</text>
+<text x="592" y="203" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start"></text>
+<text x="592" y="224" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start">The low barrier can be flown over.</text>
+<text x="592" y="245" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start">The pillars must be flown around.</text>
+<text x="592" y="266" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start"></text>
+<text x="592" y="287" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start">Outer walls are 4 m high.</text>
+<text x="592" y="308" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start">Inner walls are 3 m high.</text>
+<text x="592" y="329" font-size="14" font-weight="400" fill="#4A525B" text-anchor="start">Each grid square is 5 m.</text>
+</svg>

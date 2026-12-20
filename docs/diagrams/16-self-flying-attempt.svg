@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" width="880" height="350" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">How far the self-flying attempt got</title>
+<desc id="d">It accepted a goal and lifted off, but stopped in take-off every time. Planning and route following never ran in that version in the simulator.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="348" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="30" y="36" width="180" height="66" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="120.0" y="65.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">Goal received</text>
+<text x="120.0" y="84.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">one 3D point</text>
+<polyline points="212,69 239,69" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="242" y="36" width="180" height="66" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="332.0" y="65.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">Motors on</text>
+<text x="332.0" y="84.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">PX4 accepts control</text>
+<polyline points="424,69 451,69" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="454" y="36" width="180" height="66" rx="10" fill="#FCE8E8" stroke="#B83A3A" stroke-width="1.5"/>
+<text x="544.0" y="65.0" font-size="15" font-weight="600" fill="#8A2424" text-anchor="middle">Take off to 2 m</text>
+<text x="544.0" y="84.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">stopped here</text>
+<polyline points="636,69 663,69" fill="none" stroke="#5B6570" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="666" y="36" width="180" height="66" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="756.0" y="65.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">Ask for a route</text>
+<text x="756.0" y="84.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">never reached</text>
+<polyline points="756,104 756,142" fill="none" stroke="#5B6570" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="666" y="146" width="180" height="66" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="756.0" y="175.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">Follow the route</text>
+<text x="756.0" y="194.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">never reached</text>
+<rect x="454" y="146" width="180" height="66" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="544.0" y="175.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">Hover at the goal</text>
+<text x="544.0" y="194.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">never reached</text>
+<polyline points="664,179 638,179" fill="none" stroke="#5B6570" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="30" y="140" width="404" height="130" rx="12" fill="#FCE8E8" stroke="#B83A3A" stroke-width="1.5"/>
+<polyline points="544,104 544,122 380,122 380,138" fill="none" stroke="#B83A3A" stroke-width="2" marker-end="url(#a)"/>
+<text x="48" y="166" font-size="14.5" font-weight="600" fill="#8A2424" text-anchor="start">Why it stopped (September 10)</text>
+<text x="48" y="192" font-size="13.5" font-weight="400" fill="#4A525B" text-anchor="start">• 3 tries: more than 0.30 m away from its target</text>
+<text x="48" y="215" font-size="13.5" font-weight="400" fill="#4A525B" text-anchor="start">• 1 try: take-off was not finished after 20 seconds</text>
+<text x="48" y="238" font-size="13.5" font-weight="400" fill="#4A525B" text-anchor="start">• The cause has not been found yet.</text>
+<rect x="30" y="306" width="16" height="16" rx="4" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="54" y="319" font-size="13" font-weight="400" fill="#4A525B" text-anchor="start">Worked</text>
+<rect x="113.2" y="306" width="16" height="16" rx="4" fill="#FCE8E8" stroke="#B83A3A" stroke-width="1.5"/>
+<text x="137.2" y="319" font-size="13" font-weight="400" fill="#4A525B" text-anchor="start">Stopped</text>
+<rect x="203.60000000000002" y="306" width="16" height="16" rx="4" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5"/>
+<text x="227.60000000000002" y="319" font-size="13" font-weight="400" fill="#4A525B" text-anchor="start">Written and tested in code, not seen in the simulator</text>
+</svg>

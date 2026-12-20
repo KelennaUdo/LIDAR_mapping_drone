@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">A small-steps plan</title>
+<desc id="d">Fly the mapping demo, fly to one point, read the map for free space, plan a route, then follow it.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="248" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="24" y="50" width="146" height="92" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="97.0" y="82.5" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">1. Fly the</text>
+<text x="97.0" y="101.5" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">mapping demo</text>
+<text x="97.0" y="120.5" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">no changes</text>
+<polyline points="172,96 191,96" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="194" y="50" width="146" height="92" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="267.0" y="82.5" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">2. Fly to one</text>
+<text x="267.0" y="101.5" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">typed point</text>
+<text x="267.0" y="120.5" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">no obstacles</text>
+<polyline points="342,96 361,96" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="364" y="50" width="146" height="92" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="437.0" y="92.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">3. Ask the map</text>
+<text x="437.0" y="111.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">is it free here?</text>
+<polyline points="512,96 531,96" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="534" y="50" width="146" height="92" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="607.0" y="92.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">4. Plan a route</text>
+<text x="607.0" y="111.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">draw it, do not fly</text>
+<polyline points="682,96 701,96" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="704" y="50" width="146" height="92" rx="10" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="777.0" y="92.0" font-size="15" font-weight="600" fill="#7A4B0B" text-anchor="middle">5. Fly the route</text>
+<text x="777.0" y="111.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">then hover</text>
+<text x="440" y="180" font-size="14" font-weight="400" fill="#4A525B" text-anchor="middle">Each step is useful on its own and can be checked before the next one starts.</text>
+<rect x="30" y="210" width="16" height="16" rx="4" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="54" y="223" font-size="13" font-weight="400" fill="#4A525B" text-anchor="start">Start here</text>
+<rect x="142.0" y="210" width="16" height="16" rx="4" fill="#FFF4DC" stroke="#B7791F" stroke-width="1.5"/>
+<text x="166.0" y="223" font-size="13" font-weight="400" fill="#4A525B" text-anchor="start">Suggested, not started</text>
+</svg>

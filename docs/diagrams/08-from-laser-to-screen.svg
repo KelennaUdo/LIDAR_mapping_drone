@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">From laser to screen</title>
+<desc id="d">Gazebo produces scans, the bridge converts them, and ROS 2 shares them with KISS-ICP, RTAB-Map and RViz.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="248" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="24" y="90" width="180" height="70" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="114.0" y="121.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">Laser in Gazebo</text>
+<text x="114.0" y="140.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">10 scans a second</text>
+<polyline points="206,125 236,125" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240" y="90" width="180" height="70" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="330.0" y="121.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Bridge</text>
+<text x="330.0" y="140.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">translates the format</text>
+<polyline points="422,125 452,125" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="456" y="90" width="190" height="70" rx="10" fill="#F0EBFA" stroke="#6B4FB0" stroke-width="1.5"/>
+<text x="551.0" y="121.0" font-size="15" font-weight="600" fill="#46327A" text-anchor="middle">Shared ROS 2 topic</text>
+<text x="551.0" y="140.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">/x500/lidar/points</text>
+<rect x="700" y="24" width="156" height="54" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="778.0" y="47.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">KISS-ICP</text>
+<text x="778.0" y="66.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">tracks movement</text>
+<rect x="700" y="98" width="156" height="54" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="778.0" y="121.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">RTAB-Map</text>
+<text x="778.0" y="140.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">builds the map</text>
+<rect x="700" y="172" width="156" height="54" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="778.0" y="195.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">RViz</text>
+<text x="778.0" y="214.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">draws it on screen</text>
+<polyline points="648,125 672,125 672,51 696,51" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="648,125 696,125" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="672,125 672,199 696,199" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">Start and stop order</title>
+<desc id="d">The launcher checks everything first, starts parts one by one, and on Ctrl+C stops RTAB-Map early so the map is saved.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="378" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<text x="30" y="40" font-size="15" font-weight="600" fill="#1F2429" text-anchor="start">Starting (slam mode)</text>
+<rect x="30" y="54" width="184" height="60" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="122.0" y="80.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Checks</text>
+<text x="122.0" y="99.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">drive, image, leftovers</text>
+<polyline points="216,84 237,84" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240" y="54" width="184" height="60" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="332.0" y="80.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">DDS Agent</text>
+<text x="332.0" y="99.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">PX4 to ROS 2 link</text>
+<polyline points="426,84 447,84" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="54" width="184" height="60" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="542.0" y="80.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">Bridge</text>
+<text x="542.0" y="99.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">scans and clock</text>
+<polyline points="636,84 657,84" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="660" y="54" width="184" height="60" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="752.0" y="80.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">KISS-ICP</text>
+<text x="752.0" y="99.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">movement</text>
+<rect x="30" y="138" width="184" height="60" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="122.0" y="164.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">RTAB-Map</text>
+<text x="122.0" y="183.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">opens a map file</text>
+<polyline points="216,168 237,168" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240" y="138" width="184" height="60" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="332.0" y="164.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">QGroundControl</text>
+<text x="332.0" y="183.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">status window</text>
+<polyline points="426,168 447,168" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="138" width="184" height="60" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="542.0" y="164.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">RViz</text>
+<text x="542.0" y="183.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">map window</text>
+<polyline points="636,168 657,168" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="660" y="138" width="184" height="60" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="752.0" y="164.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">PX4 and Gazebo</text>
+<text x="752.0" y="183.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the simulator</text>
+<polyline points="752,116 752,126 122,126 122,135" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<text x="30" y="242" font-size="15" font-weight="600" fill="#1F2429" text-anchor="start">Stopping (Ctrl+C)</text>
+<rect x="30" y="258" width="118" height="64" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="89.0" y="294.5" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">RViz</text>
+<polyline points="150,290 166,290" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="169" y="258" width="118" height="64" rx="10" fill="#E6F4EA" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="228.0" y="286.0" font-size="15" font-weight="600" fill="#1B5E36" text-anchor="middle">RTAB-Map</text>
+<text x="228.0" y="305.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">saves the map</text>
+<polyline points="289,290 305,290" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="308" y="258" width="118" height="64" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="367.0" y="294.5" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">KISS-ICP</text>
+<polyline points="428,290 444,290" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="447" y="258" width="118" height="64" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="506.0" y="294.5" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Bridge</text>
+<polyline points="567,290 583,290" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="586" y="258" width="118" height="64" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="645.0" y="285.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">DDS Agent,</text>
+<text x="645.0" y="304.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">PX4, Gazebo</text>
+<polyline points="706,290 722,290" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="725" y="258" width="118" height="64" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="784.0" y="285.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">QGround-</text>
+<text x="784.0" y="304.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Control</text>
+<text x="440" y="354" font-size="13.5" font-weight="400" fill="#4A525B" text-anchor="middle">RTAB-Map stops while its inputs are still alive, and gets up to 30 seconds to finish saving.</text>
+</svg>

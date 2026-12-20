@@ -1,129 +1,74 @@
 # LiDAR Mapping Drone
 
-This project gives a simulated PX4 X500 drone a live 3D mapping pipeline. The
-drone flies inside a custom Gazebo arena, observes the environment with a
-project-owned 3D LiDAR, estimates its motion with KISS-ICP, and builds a
-persistent map with RTAB-Map.
+A simulated drone flies around a room, looks at it with a 3D laser scanner
+(a **LiDAR**), and builds a 3D map while it flies.
 
-The current checkpoint is **stable simulated flight and live 3D SLAM**.
-Autonomous 3D navigation is the next phase; the earlier navigation prototype is
-preserved separately on the `feature/3d-navigation` branch.
+![A drone flies, its laser looks around, and a 3D map appears](docs/diagrams/01-the-idea.svg)
 
-## Demo
+Here it is working:
 
-![Live 3D SLAM demonstration](docs/media/live_3d_slam_demo.gif)
+![Live 3D mapping demo](docs/media/live_3d_slam_demo.gif)
 
-This 14-second highlight loop shows the Gazebo environment, raw LiDAR returns,
-KISS-ICP odometry, the live OctoMap view, and the final RTAB-Map
-reconstruction. The full 48-second edit adds the complete sequence and music.
+## Where the project is
 
-Music: **Reach The Top** by Shane Ivers —
-[Silverman Sound](https://www.silvermansound.com) — CC BY 4.0.
+The drone can map. The next goal is for it to fly itself.
 
-## System at a Glance
+![Mapping works, flying itself is next](docs/diagrams/02-where-we-are.svg)
 
-```text
-QGroundControl
-      |
-      v
-PX4 SITL in Docker ------> Gazebo X500 flight simulation
-                                  |
-                                  v
-                             3D LiDAR
-                                  |
-                                  v
-                           ros_gz_bridge
-                                  |
-                                  v
-                      ROS 2 PointCloud2
-                                  |
-                                  v
-                             KISS-ICP
-                         LiDAR odometry
-                                  |
-                                  v
-                             RTAB-Map
-                    graph SLAM + saved database
-                         /                \
-                        v                  v
-                 OctoMap in RViz    persistent 3D map
-```
+## Start here
 
-KISS-ICP answers, “How did the LiDAR move between scans?” RTAB-Map uses those
-motion estimates and the scans to assemble a map of the complete session.
-OctoMap converts the result into occupied, free, and unknown 3D space for
-visualization and future planning.
+Been away for a while? Read these three, in order. They take about five
+minutes each.
 
-## What Works Today
+1. [How it works](docs/1-start-here/how-it-works.md): the whole project in a few pictures.
+2. [Where we are](docs/1-start-here/where-we-are.md): what works, what doesn't, and what to do next.
+3. [Fly it](docs/1-start-here/fly-it.md): start the simulator and make a map.
 
-- PX4 `v1.17.0` and the Gazebo X500 run with GPU acceleration in Docker.
-- A single simulated 3D LiDAR is mounted on the X500 and publishes at 10 Hz.
-- `ros_gz_bridge` carries its live point cloud into ROS 2.
-- KISS-ICP produces coherent LiDAR odometry that has been compared with PX4.
-- RTAB-Map builds and saves a live 3D reconstruction of the arena.
-- RViz displays the map, graph, odometry, and OctoMap occupancy.
-- Ordered shutdown preserves the timestamped SLAM database.
+You can stop there. Open the rest only when you need it.
 
-## Quick Start
+## Go deeper when you need to
 
-Complete the machine and external-workspace setup in
-[PX4_SETUP.md](PX4_SETUP.md) first. For the normal live-mapping session:
+![Choose a level depending on what you need](docs/diagrams/03-which-guide.svg)
 
-`/mnt/px4-workspace` is a machine-specific mount point backed by a 30 GB ext4
-filesystem image stored on an external hard drive. It is not part of this Git
-repository and must be mounted before PX4 can run.
+### Level 2: understand one part
 
-```bash
-./scripts/px4_workspace.sh connect
-./src/px4_sitl_bringup/scripts/run_px4.sh slam
-```
+| Guide | The question it answers |
+| --- | --- |
+| [Simulator and drone](docs/2-the-parts/simulator-and-drone.md) | What is the drone flying in, and what keeps it steady? |
+| [Laser scanner](docs/2-the-parts/laser-scanner.md) | How does the drone see the room? |
+| [Motion tracking](docs/2-the-parts/motion-tracking.md) | How does it know how far it has moved? |
+| [Map building](docs/2-the-parts/map-building.md) | How do scans become a map I can open later? |
+| [Flying from code](docs/2-the-parts/flying-from-code.md) | How does a program tell the drone where to go? |
 
-Use QGroundControl or the project's teleoperation helper to fly through the
-arena. Press `Ctrl+C` in the launch terminal to stop the complete session and
-save the timestamped RTAB-Map database.
+### Level 3: change it or fix it
 
-The runner also accepts `simulation` and `odometry`; running it without an
-argument currently selects `odometry`. See
-[the SLAM guide](docs/RTABMAP_SLAM.md) for the mode breakdown.
+| Guide | Open it when |
+| --- | --- |
+| [What the launcher does](docs/3-under-the-hood/launcher.md) | You want to change how things start, or find a log |
+| [Topics and frames](docs/3-under-the-hood/topics-and-frames.md) | You are writing code that reads or sends data |
+| [The self-flying attempt](docs/3-under-the-hood/self-flying-attempt.md) | You are ready to work on navigation |
+| [Rebuild from scratch](docs/3-under-the-hood/rebuild-from-scratch.md) | You have a new computer or a new drive |
 
-## View a Saved Map
+### Look things up
 
-Databases are written under `/mnt/px4-workspace/rtabmap_maps/`. Find the newest
-one with:
+- [Commands](docs/reference/commands.md): Git, Docker, ROS 2 and the drive.
+- [Troubleshooting](docs/reference/troubleshooting.md): what to check when something fails.
+- [Lessons learned](docs/reference/lessons-learned.md): why the project is built this way.
 
-```bash
-ls -1t /mnt/px4-workspace/rtabmap_maps/*.db | head -n 1
-```
+## What is in this folder
 
-Open the reported path:
+| Folder | What it holds |
+| --- | --- |
+| `src/px4_sitl_bringup` | The launcher, the room, the drone model and the mapping settings |
+| `src/px4_offboard_control` | Two small programs that fly the drone |
+| `scripts` | The helper that connects the Seagate drive |
+| `tools/odometry_comparison` | A tool that [checks the motion tracking](tools/odometry_comparison/README.md) |
+| `docker/px4` | The recipe for the box the simulator runs in |
+| `docs` | These guides |
 
-```bash
-rtabmap-databaseViewer /mnt/px4-workspace/rtabmap_maps/<database>.db
-```
+## Credits
 
-Choose **Yes** when asked to use the database parameters, then use
-**Edit → View 3D map**. Clear **From RGB-D images** because this is a
-LiDAR-only map.
+Music in the full demo video: **Reach The Top** by Shane Ivers,
+[Silverman Sound](https://www.silvermansound.com), CC BY 4.0.
 
-## Documentation
-
-- [Project journey](docs/PROJECT_JOURNEY.md): visual record of each mapping milestone.
-- [Live RTAB-Map SLAM](docs/RTABMAP_SLAM.md): runtime, outputs, and database workflow.
-- [KISS-ICP setup](docs/KISS_ICP_SETUP.md): LiDAR odometry architecture and validation.
-- [X500 3D LiDAR](docs/X500_3D_LIDAR.md): sensor model, bridge, and frame relationships.
-
-## Next Phase
-
-The next goal is:
-
-```text
-live 3D SLAM
-    -> manually selected 3D goal
-    -> collision-free 3D planning
-    -> PX4 Offboard execution
-    -> reach the goal and hover
-```
-
-The SLAM stack is working infrastructure for that phase. Navigation will be
-rebuilt deliberately from this checkpoint rather than mixed into the mapping
-pipeline.
+The code is under the [MIT License](LICENSE).

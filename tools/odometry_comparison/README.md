@@ -1,16 +1,14 @@
 # KISS-ICP and PX4 Odometry Comparison
 
+[← README](../../README.md) · [Motion tracking](../../docs/2-the-parts/motion-tracking.md)
+
 This developer tool compares the position trajectory estimated by KISS-ICP
 with the position trajectory estimated by PX4. It does not command the drone,
 change either estimator, or tune KISS-ICP.
 
-## Mental Model
+## How It Works
 
-```text
-3D LiDAR scans -> KISS-ICP -> /kiss/odometry ---------+
-                                                      +-> plots and error summary
-PX4 estimator  -> DDS Agent -> /fmu/out/vehicle_odometry +
-```
+![Two separate estimates of one flight are compared](../../docs/diagrams/19-checking-the-tracker.svg)
 
 PX4 normally reports positions in North-East-Down (NED). The tool converts
 them to East-North-Up (ENU), moves both trajectories to a common starting
@@ -33,7 +31,10 @@ cd /home/kelenna-udo/LIDAR_mapping_drone
 ./tools/odometry_comparison/run_comparison.sh
 ```
 
-In terminal 2, launch KISS-ICP and replay the recorded mapping flight:
+In terminal 2, launch KISS-ICP and replay a recorded flight. Replace
+`YOUR_RECORDING` with a folder inside `bags/`. Recordings are not stored in Git,
+so you may need to [record a flight](../../docs/reference/commands.md#ros-2)
+first.
 
 ```bash
 source /opt/ros/lyrical/setup.bash
@@ -42,7 +43,7 @@ source /mnt/px4-workspace/kiss_icp_ws/install/setup.bash
 
 ros2 launch kiss_icp odometry.launch.py \
   topic:=/x500/lidar/points \
-  bagfile:=/home/kelenna-udo/LIDAR_mapping_drone/bags/x500_mapping_loop_20260818_152906 \
+  bagfile:=/home/kelenna-udo/LIDAR_mapping_drone/bags/YOUR_RECORDING \
   visualize:=true
 ```
 

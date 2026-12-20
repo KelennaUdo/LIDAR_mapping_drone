@@ -1,4 +1,6 @@
-# Lessons Learned
+# Lessons learned
+
+[← Back to the README](../../README.md)
 
 This project has involved more than building a drone simulation. It has also
 required me to decide which problems I actually want to solve, which tools I
@@ -150,13 +152,7 @@ to make an informed decision about whether to build it, reuse it, or isolate it.
 
 Those decisions have gradually produced a clearer project architecture:
 
-```text
-Gazebo X500
-    -> PX4 flight control
-    -> ROS 2 Offboard commands
-    -> 3D LiDAR sensing
-    -> mapping and SLAM
-```
+![The whole system](../diagrams/04-the-system.svg)
 
 The detours were not separate from the project. They were part of learning how
 to build it.
