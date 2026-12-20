@@ -1,7 +1,7 @@
 # LiDAR Mapping Drone
 
-A simulated drone that builds a 3D map of a room while it flies, using only a
-laser scanner (a **LiDAR**) to work out where it is.
+A simulated drone that builds a 3D map of a room while it flies. The map is made
+from laser scanner (**LiDAR**) data alone, with no camera or GPS.
 
 ![Live 3D mapping demo](docs/media/live_3d_slam_demo.gif)
 
