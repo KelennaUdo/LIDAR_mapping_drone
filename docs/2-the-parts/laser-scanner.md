@@ -2,8 +2,8 @@
 
 [← README](../../README.md) · Level 2 · understand one part
 
-**In one sentence:** a spinning laser on top of the drone measures the distance
-to everything around it, ten times a second.
+**In one sentence:** a laser on top of the drone measures the distance to the
+surfaces around it, ten times a second.
 
 ![The laser mounted on the X500 drone](../images/x500_lidar_mount.png)
 
@@ -22,6 +22,24 @@ Gazebo and ROS 2 use different message formats. The **bridge** translates
 between them. It also passes on Gazebo's clock, so every program agrees on what
 time it is inside the simulation.
 
+### Step by step
+
+1. **The laser measures distances in many directions.** Each direction that hits
+   a surface gives one dot.
+2. **Gazebo puts the dots in one message.** This is one scan.
+3. **The bridge converts the message for ROS 2** and sends it to the topic
+   `/x500/lidar/points`.
+4. **KISS-ICP, RTAB-Map and RViz read that topic.** They all get the same scan.
+
+## What affects what
+
+| If this changes | This happens | Because |
+| --- | --- | --- |
+| More rows or points | The map has more detail, but the computer works harder | Every dot has to be simulated and processed |
+| Longer range | Far walls appear sooner | More surfaces are close enough to measure |
+| Something blocks the laser | The area behind it is missing from the scan | The laser cannot pass through surfaces |
+| The bridge stops | Motion tracking and mapping stop too | Neither gets new scans |
+
 ## The settings
 
 | Setting | Value | What it means |
@@ -30,7 +48,7 @@ time it is inside the simulation.
 | Up and down | 30 degrees, 16 rows | It does not see far above or below itself |
 | Range | 0.3 m to 30 m | Closer or further than this is ignored |
 | Speed | 10 scans a second | |
-| Noise | 0.01 m | Small errors, like a real sensor |
+| Noise | 0.01 m | Small random errors, because real sensors have them |
 
 These numbers are kept modest on purpose, so the laptop can keep up. They are
 set in [`model.sdf`](../../src/px4_sitl_bringup/models/x500/model.sdf).

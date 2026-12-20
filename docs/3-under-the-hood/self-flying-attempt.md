@@ -34,7 +34,7 @@ step until it finds the shortest safe way through.
 | Checks for free space | Passed its code tests |
 | Flying program | Passed its code tests, but stopped in take-off in the simulator. About 1,050 lines long |
 
-All 27 tests passed on September 10. The tests use a pretend PX4, so they could
+All 27 tests passed on September 10. The tests use a stand-in for PX4, not the simulator, so they could
 not catch what went wrong in the simulator.
 
 ## What to do differently

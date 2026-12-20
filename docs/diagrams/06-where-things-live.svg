@@ -20,7 +20,7 @@
 <text x="224.0" y="290.5" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">a ready-made Ubuntu 24.04</text>
 <text x="224.0" y="307.5" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">that can run PX4</text>
 <rect x="480" y="62" width="352" height="260" rx="12" fill="#F7F9FB" stroke="#8A929C" stroke-width="1.5"/>
-<text x="656" y="86" font-size="13.5" font-weight="600" fill="#2B3138" text-anchor="middle">One big file that acts like a Linux drive</text>
+<text x="656" y="86" font-size="13.5" font-weight="600" fill="#2B3138" text-anchor="middle">One 30 GB file with a Linux file system</text>
 <text x="656" y="104" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">appears at /mnt/px4-workspace</text>
 <rect x="496" y="120" width="156" height="82" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
 <text x="574.0" y="157.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">PX4</text>

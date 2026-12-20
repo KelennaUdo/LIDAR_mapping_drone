@@ -71,7 +71,7 @@ do it again if the Dockerfile changes.
 
 All three live on the drive, under `/mnt/px4-workspace`.
 
-**DDS Agent** (carries messages between PX4 and ROS 2). Version `v2.4.3`. The
+**DDS Agent** (passes messages between PX4 and ROS 2). Version `v2.4.3`. The
 build commands were not written down, so follow
 [PX4's guide](https://docs.px4.io/main/en/middleware/uxrce_dds). It runs inside
 the Docker image, so build it there. The launcher expects to find

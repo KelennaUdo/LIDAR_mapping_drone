@@ -5,7 +5,7 @@
 <rect x="1" y="1" width="878" height="268" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
 <rect x="30" y="28" width="250" height="150" rx="12" fill="#F7F9FB" stroke="#D0D7DE"/>
 <text x="155" y="208" font-size="16" font-weight="600" fill="#1F2429" text-anchor="middle">1. The drone flies</text>
-<text x="155" y="231" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">inside a pretend room</text>
+<text x="155" y="231" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">inside a simulated room</text>
 <polyline points="286,103 309,103" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
 <rect x="315" y="28" width="250" height="150" rx="12" fill="#F7F9FB" stroke="#D0D7DE"/>
 <text x="440" y="208" font-size="16" font-weight="600" fill="#1F2429" text-anchor="middle">2. A laser looks around</text>

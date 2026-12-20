@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" width="880" height="230" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<title id="t">What affects what</title>
+<desc id="d">Flying too fast makes scans differ more, which makes matching less accurate, which gives a wrong position, which puts walls in the wrong place.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6570"/></marker></defs>
+<rect x="1" y="1" width="878" height="228" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="18" y="66" width="154" height="72" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="95.0" y="98.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">You fly too fast</text>
+<text x="95.0" y="117.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the cause</text>
+<polyline points="174,102 188,102" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="190" y="66" width="154" height="72" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="267.0" y="98.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Scans differ more</text>
+<text x="267.0" y="117.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">from one to the next</text>
+<polyline points="346,102 360,102" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="362" y="66" width="154" height="72" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="439.0" y="98.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Matching is worse</text>
+<text x="439.0" y="117.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">in KISS-ICP</text>
+<polyline points="518,102 532,102" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="534" y="66" width="154" height="72" rx="10" fill="#F3F4F6" stroke="#8A929C" stroke-width="1.5"/>
+<text x="611.0" y="98.0" font-size="15" font-weight="600" fill="#2B3138" text-anchor="middle">Position is wrong</text>
+<text x="611.0" y="117.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">sent to RTAB-Map</text>
+<polyline points="690,102 704,102" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
+<rect x="706" y="66" width="154" height="72" rx="10" fill="#FCE8E8" stroke="#B83A3A" stroke-width="1.5"/>
+<text x="783.0" y="98.0" font-size="15" font-weight="600" fill="#8A2424" text-anchor="middle">Walls are doubled</text>
+<text x="783.0" y="117.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">on the map</text>
+<text x="18" y="40" font-size="15" font-weight="600" fill="#1F2429" text-anchor="start">Example: one cause, followed to its result</text>
+<text x="440" y="186" font-size="14" font-weight="400" fill="#4A525B" text-anchor="middle">To fix it, work backwards: check the map, then the position, then the scans, then how you flew.</text>
+</svg>

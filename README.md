@@ -63,7 +63,7 @@ You can stop there. Open the rest only when you need it.
 | `src/px4_offboard_control` | Two small programs that fly the drone |
 | `scripts` | The helper that connects the Seagate drive |
 | `tools/odometry_comparison` | A tool that [checks the motion tracking](tools/odometry_comparison/README.md) |
-| `docker/px4` | The recipe for the box the simulator runs in |
+| `docker/px4` | The file that defines the Docker image PX4 runs in |
 | `docs` | These guides |
 
 ## Credits

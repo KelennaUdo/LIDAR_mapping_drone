@@ -13,12 +13,12 @@ A **topic** is a named channel that programs post messages to.
 | `/clock` | Simulation time | Bridge |
 | `/x500/lidar/points` | Laser scans (`PointCloud2`) | Bridge |
 | `/kiss/odometry` | Estimated movement (`Odometry`) | KISS-ICP |
-| `/kiss/local_map` | KISS-ICP's short-term map | KISS-ICP |
-| `/rtabmap/mapData` | The map's remembered places and links | RTAB-Map |
+| `/kiss/local_map` | KISS-ICP's recent scans, deleted when it stops | KISS-ICP |
+| `/rtabmap/mapData` | The saved places and the links between them | RTAB-Map |
 | `/rtabmap/cloud_map` | The map as dots | RTAB-Map |
 | `/rtabmap/octomap_binary` | The map as free, occupied and unknown cubes | RTAB-Map |
 | `/fmu/out/...` | PX4's status and position, such as `/fmu/out/vehicle_odometry` | PX4 |
-| `/fmu/in/offboard_control_mode` | "I am still here, and I am sending positions" | Your program |
+| `/fmu/in/offboard_control_mode` | Tells PX4 your program is running and sending positions | Your program |
 | `/fmu/in/trajectory_setpoint` | Where the drone should be | Your program |
 | `/fmu/in/vehicle_command` | Arm, change mode, land | Your program |
 
@@ -38,9 +38,10 @@ ros2 topic echo /fmu/out/vehicle_status_v1 --once
 
 ## Frames
 
-A **frame** is a point of view for measuring positions. "Two metres ahead of
-the laser" and "two metres from the corner of the room" are different frames.
-ROS 2 links them in a chain called **TF**.
+A **frame** is a starting point and a set of directions for measuring positions.
+The same wall can be 2 metres from the laser and 7 metres from the take-off spot.
+Both are correct, but they are measured in different frames. ROS 2 stores how the
+frames relate in a chain called **TF**, so programs can convert between them.
 
 ![The chain of frames in each mode](../diagrams/15-frames.svg)
 

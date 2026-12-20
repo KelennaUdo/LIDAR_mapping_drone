@@ -9,8 +9,20 @@ out how far the drone has moved.
 
 ![A new scan is slid until it lines up, and the slide is the movement](../diagrams/09-tracking-movement.svg)
 
-Imagine two see-through drawings of the same room, made a moment apart. Slide
-one until the walls match. How far you slid it is how far you moved.
+Between two scans, the walls do not move. Only the drone does. So if the walls
+look 10 cm closer, the drone moved 10 cm towards them.
+
+### Step by step
+
+1. **A new scan arrives.**
+2. **KISS-ICP guesses the new position.** It assumes the drone kept moving the
+   way it was already moving.
+3. **It matches each dot in the new scan to the nearest dot from recent scans.**
+4. **It shifts and turns the new scan to make those pairs closer together.** It
+   repeats steps 3 and 4 until the scan stops moving.
+5. **The final position is the drone's new position.**
+6. **It sends the result to `/kiss/odometry`** and adds the scan to its list of
+   recent dots, ready for the next one.
 
 This estimate of movement is called **odometry**.
 
@@ -50,10 +62,20 @@ They agree closely. That is a good sign, but not proof: PX4's answer is also an
 estimate, not the exact truth. To run the check yourself, see the
 [comparison tool](../../tools/odometry_comparison/README.md).
 
-## The weak spot
+## What affects what
 
-Every estimate has a tiny error, and the errors add up. Over a long flight the
-drone's idea of where it is slowly slides away from the truth. This is called
-**drift**. The next part is what fixes it.
+| If this happens | The result is | Because |
+| --- | --- | --- |
+| The drone moves or turns quickly | Tracking is less accurate | Two scans in a row look more different, so dots are easier to match wrongly |
+| The drone sees few surfaces | Tracking is less accurate | There are fewer dots to match |
+| The area has no distinct shapes | Tracking can miss movement | A long flat wall looks the same as you move along it |
+| The tracking is wrong | The map is wrong too | RTAB-Map places scans using this result |
+
+## Why small errors matter
+
+Each new position is worked out from the one before it. A small error in one step
+is therefore still there in the next, and new errors are added to it. Over a long
+flight the estimated position moves away from the true one. This is called
+**drift**. RTAB-Map corrects it, as the next part explains.
 
 **Next part:** [Map building](map-building.md)

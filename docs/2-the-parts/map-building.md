@@ -9,12 +9,22 @@ it recognises a place, and saves it to a file.
 
 ## How it corrects itself
 
-Motion tracking drifts a little. RTAB-Map remembers places along the way. When
-it recognises one, it can pull the whole path back into line.
+1. **RTAB-Map saves a place about once a second.** Each place holds a scan and the
+   drone's estimated position.
+2. **It links each place to the one before it.** The link is the movement that
+   KISS-ICP measured.
+3. **It compares the new scan with scans from places nearby.** It is looking for a
+   place the drone has been before.
+4. **If two scans match, it adds a link between those two places.** This is a
+   **loop closure**.
+5. **It adjusts all the positions so that every link fits.** This reduces the
+   drift, because the new link shows how far off the path was.
+6. **It redraws the map** using the corrected positions.
 
 ![Drift builds up, a place is recognised, and the path is corrected](../diagrams/10-fixing-drift.svg)
 
-That is why you should fly back near the start before landing.
+Fly back near the start before you land. It gives RTAB-Map a known place to find,
+so it has a chance to correct the path.
 
 So far we have seen this work over a short stretch only. A long loop has not
 been tested on purpose yet.
@@ -28,6 +38,15 @@ The map is also stored as small cubes, 10 cm wide. This version is called an
 
 This matters for the next stage. A drone that flies itself should only fly
 through space it knows is free. Unknown space might hide a wall.
+
+## What affects what
+
+| If this happens | The result is | Because |
+| --- | --- | --- |
+| Motion tracking is wrong | Walls look doubled or bent | Scans are placed using the wrong positions |
+| You never return to a known place | Drift stays in the map | There is no extra link to correct it |
+| You do not fly somewhere | It stays unknown | The laser never measured it |
+| You close the terminal instead of pressing `Ctrl+C` | The map may not be saved properly | RTAB-Map needs time to finish writing the file |
 
 ## Open a saved map
 

@@ -33,7 +33,7 @@
 <circle cx="404" cy="180" r="5" fill="#2F6DB5"/>
 <text x="372" y="230" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">start</text>
 <polyline points="404,180 368,210" fill="none" stroke="#B83A3A" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="438" y="130" font-size="13" font-weight="600" fill="#8A2424" text-anchor="middle">&quot;I was here before&quot;</text>
+<text x="438" y="130" font-size="13" font-weight="600" fill="#8A2424" text-anchor="middle">same place found</text>
 <polyline points="652,210 650,150 652,90 722,86 792,90 796,150 792,210 742,212 692,211" fill="none" stroke="#2E7D4F" stroke-width="2"/>
 <circle cx="652" cy="210" r="5" fill="#2E7D4F"/>
 <circle cx="650" cy="150" r="5" fill="#2E7D4F"/>
@@ -46,5 +46,5 @@
 <circle cx="692" cy="211" r="5" fill="#2E7D4F"/>
 <text x="656" y="230" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">start</text>
 <polyline points="692,211 652,210" fill="none" stroke="#2E7D4F" stroke-width="2"/>
-<text x="440" y="304" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">Each dot is a place RTAB-Map remembers. Spotting an old place again is called a loop closure.</text>
+<text x="440" y="304" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">Each dot is a place RTAB-Map saved. Spotting an old place again is called a loop closure.</text>
 </svg>

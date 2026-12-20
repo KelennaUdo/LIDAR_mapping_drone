@@ -8,7 +8,7 @@
 <text x="140.0" y="77.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">target: 2 m above the start</text>
 <polyline points="252,62 300,62" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
 <rect x="304" y="30" width="250" height="64" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
-<text x="429.0" y="58.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">Send &quot;I am here&quot; and target</text>
+<text x="429.0" y="58.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">Send the target position</text>
 <text x="429.0" y="77.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">10 times a second</text>
 <polyline points="556,62 604,62" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
 <polygon points="720,20.0 833.0,62 720,104.0 607.0,62" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>

@@ -4,7 +4,7 @@
 
 Everything starts from one script,
 [`run_px4.sh`](../../src/px4_sitl_bringup/scripts/run_px4.sh). It starts each
-program, watches over them, and shuts them down in a safe order.
+program, checks that it is running, and shuts them all down in a safe order.
 
 ## Three ways to start
 

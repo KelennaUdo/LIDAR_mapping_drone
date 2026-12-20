@@ -18,16 +18,36 @@ PX4 calls this **Offboard** mode: the targets come from outside the autopilot.
 
 ![The steps inside offboard_control](../diagrams/12-automatic-flight.svg)
 
+1. **The program starts sending messages to PX4, 10 times a second.** One says
+   "I am sending positions". The other holds the target position.
+2. **It waits one second.** PX4 only allows Offboard mode if those messages are
+   already arriving.
+3. **It asks for Offboard mode, then asks to switch the motors on.**
+4. **PX4 flies to the target.** The program keeps sending the same target, so the
+   drone climbs and then hovers.
+5. **After 15 seconds, it asks PX4 to land** and stops sending targets.
+
 Two rules explain most of the code:
 
-1. **Keep talking.** PX4 wants to hear from your program many times a second. If
-   the messages stop, PX4 decides it has lost you and takes over.
+1. **Never stop sending.** If the messages stop, PX4 leaves Offboard mode and uses
+   its own safety action. It does this because a program that has crashed can no
+   longer control the drone.
 2. **Down is positive.** PX4 counts north, east and **down**. So 2 metres up is
    written as `z = -2`.
 
 Read it in [`offboard_control.cpp`](../../src/px4_offboard_control/src/offboard_control.cpp).
 It is the best file to start with, because it has comments all the way through.
 Start at `control_loop()`.
+
+## What affects what
+
+| If your program does this | This happens | Because |
+| --- | --- | --- |
+| Changes the target | The drone flies to the new position | PX4 always flies towards the latest target |
+| Sends the same target | The drone hovers | There is no difference left to remove |
+| Stops sending | PX4 uses its safety action | It can no longer tell whether the program is running |
+| Sends a positive `z` | The target is below the start | PX4 counts down as positive |
+| Runs at the same time as another flight program | The drone gets conflicting targets | PX4 listens to both |
 
 ## Try it
 

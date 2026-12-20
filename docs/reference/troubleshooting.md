@@ -10,7 +10,7 @@ Find the message or the problem you see.
 | --- | --- | --- |
 | `PX4 checkout not found` | The drive is not connected | `./scripts/px4_workspace.sh connect` |
 | `Seagate drive not found by label` | Ubuntu has not noticed the drive | Plug it in again, wait a few seconds, retry |
-| `Docker image not found` | The simulator's box is missing | `./docker/px4/build_image.sh` with the drive connected |
+| `Docker image not found` | The image PX4 runs in is not on this computer | `./docker/px4/build_image.sh` with the drive connected |
 | `Docker container name is already in use` | The last session did not close fully | `./scripts/px4_workspace.sh disconnect`, then connect again |
 | `KISS-ICP is already running` or `RTAB-Map is already running` | A program was left over | Run the stop command printed in the message |
 | `Project install setup not found` | Your code has not been built | Follow [step 6 of the rebuild guide](../3-under-the-hood/rebuild-from-scratch.md#6-build-this-project) |
@@ -29,8 +29,8 @@ Find the message or the problem you see.
 | Problem | Check |
 | --- | --- |
 | No map appears | Did you type `slam`? Without it, no map is built |
+| The map looks doubled or bent | Motion tracking was probably wrong. Fly more slowly and turn gently, so each scan looks similar to the last |
 | RViz is empty | Are scans arriving? `ros2 topic hz /x500/lidar/points` should show about 10 |
-| The map looks smeared or doubled | Fly more slowly and turn gently, then try again |
 | The map stops early | Look at the end of `/tmp/px4-rtabmap.log` |
 
 Other logs are listed in [the launcher guide](../3-under-the-hood/launcher.md#logs).
