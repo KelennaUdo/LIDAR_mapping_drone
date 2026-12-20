@@ -17,7 +17,7 @@ when you stop.
 ## What has not been shown yet
 
 - **The drone flying itself.** A first version stopped during take-off, so this
-  is being rebuilt from scratch. See [what happened](../3-under-the-hood/self-flying-attempt.md).
+  is being rebuilt from scratch. See [what happened](../3-under-the-hood/3-self-flying-attempt.md).
 - **Fixing the map after a long flight.** The map can correct itself when the
   drone returns to a place it knows. We have seen this over a short stretch, but
   have not tested it on a long loop.
@@ -31,7 +31,7 @@ This is a suggested order, not a fixed plan. Change it as you learn.
 
 | Step | What to do | You are done when |
 | --- | --- | --- |
-| 1 | [Fly the mapping demo](fly-it.md) and change nothing | You have a new saved map |
+| 1 | [Fly the mapping demo](3-fly-it.md) and change nothing | You have a new saved map |
 | 2 | Make a small program that flies to one point you type in | The drone reaches it and hovers |
 | 3 | Ask the map whether that point is free | It says no to a point inside a wall |
 | 4 | Plan a route around an obstacle and draw it in RViz | The line goes around, not through |
@@ -39,7 +39,7 @@ This is a suggested order, not a fixed plan. Change it as you learn.
 
 For step 2, start from
 [`offboard_control.cpp`](../../src/px4_offboard_control/src/offboard_control.cpp).
-It already takes off, hovers and lands. [Flying from code](../2-the-parts/flying-from-code.md)
+It already takes off, hovers and lands. [Flying from code](../2-the-parts/5-flying-from-code.md)
 explains it.
 
 ## Where the older work is
@@ -53,4 +53,4 @@ Each stage of the project has its own Git branch.
 
 The other `feature/` branches are older steps on the way to `main`.
 
-**Next:** [Fly it](fly-it.md)
+**Next:** [Fly it](3-fly-it.md)

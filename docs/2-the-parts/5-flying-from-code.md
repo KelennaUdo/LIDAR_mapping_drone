@@ -83,5 +83,5 @@ Success ends with `Summary: 1 package finished`.
 These programs are for learning in the simulator. They do not check whether PX4
 accepted a command, and they do not look for obstacles.
 
-**Go deeper:** [Topics and frames](../3-under-the-hood/topics-and-frames.md) ·
-[The self-flying attempt](../3-under-the-hood/self-flying-attempt.md)
+**Go deeper:** [Topics and frames](../3-under-the-hood/2-topics-and-frames.md) ·
+[The self-flying attempt](../3-under-the-hood/3-self-flying-attempt.md)

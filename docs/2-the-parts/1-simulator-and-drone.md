@@ -70,6 +70,6 @@ Fly without any mapping:
 ./src/px4_sitl_bringup/scripts/run_px4.sh simulation
 ```
 
-**Go deeper:** [What the launcher does](../3-under-the-hood/launcher.md) ·
-[Rebuild from scratch](../3-under-the-hood/rebuild-from-scratch.md) ·
-**Next part:** [Laser scanner](laser-scanner.md)
+**Go deeper:** [What the launcher does](../3-under-the-hood/1-launcher.md) ·
+[Rebuild from scratch](../3-under-the-hood/4-rebuild-from-scratch.md) ·
+**Next part:** [Laser scanner](2-laser-scanner.md)

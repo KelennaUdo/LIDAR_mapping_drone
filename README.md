@@ -31,7 +31,7 @@ software that flies real drones, together with ROS 2 and Gazebo.
 - KISS-ICP's position was compared with PX4's own estimate over a three-minute
   flight. The two typically differed by **0.13 m** (RMSE). PX4's position is also
   an estimate, so this shows agreement rather than exact accuracy.
-  [See the comparison](docs/2-the-parts/motion-tracking.md#can-we-trust-it).
+  [See the comparison](docs/2-the-parts/3-motion-tracking.md#can-we-trust-it).
 
 ## Project status
 
@@ -41,7 +41,7 @@ while avoiding obstacles.
 ![Mapping works, flying itself is next](docs/diagrams/02-where-we-are.svg)
 
 An early self-flying version was tested but did not get past take-off.
-[What was learned from it](docs/3-under-the-hood/self-flying-attempt.md).
+[What was learned from it](docs/3-under-the-hood/3-self-flying-attempt.md).
 
 ## Built with
 
@@ -64,35 +64,36 @@ This project was built for one computer, so it does not install in one step. It
 needs Ubuntu 26.04, ROS 2 Lyrical, Docker and an NVIDIA graphics card. The
 scripts also expect PX4 to be stored on an external drive.
 
-- **Setting it up for the first time:** [Rebuild from scratch](docs/3-under-the-hood/rebuild-from-scratch.md)
-- **Already set up:** [Fly it](docs/1-start-here/fly-it.md)
+- **Setting it up for the first time:** [Rebuild from scratch](docs/3-under-the-hood/4-rebuild-from-scratch.md)
+- **Already set up:** [Fly it](docs/1-start-here/3-fly-it.md)
 
 ## Guides
 
-The guides come in three levels, from simple to detailed.
+The guides come in three levels, from simple to detailed. Within each level, the
+numbers show the reading order.
 
 ![Choose a level depending on what you need](docs/diagrams/03-which-guide.svg)
 
 **Level 1: the overview**
 
-- [How it works](docs/1-start-here/how-it-works.md): the full explanation, step by step
-- [Where we are](docs/1-start-here/where-we-are.md): what works and what comes next
-- [Fly it](docs/1-start-here/fly-it.md): start the simulator and make a map
+1. [How it works](docs/1-start-here/1-how-it-works.md): the full explanation, step by step
+2. [Where we are](docs/1-start-here/2-where-we-are.md): what works and what comes next
+3. [Fly it](docs/1-start-here/3-fly-it.md): start the simulator and make a map
 
 **Level 2: one part at a time**
 
-- [Simulator and drone](docs/2-the-parts/simulator-and-drone.md): what the drone flies in and what controls it
-- [Laser scanner](docs/2-the-parts/laser-scanner.md): how the drone measures the room
-- [Motion tracking](docs/2-the-parts/motion-tracking.md): how it knows how far it has moved
-- [Map building](docs/2-the-parts/map-building.md): how scans become a map
-- [Flying from code](docs/2-the-parts/flying-from-code.md): how a program controls the drone
+1. [Simulator and drone](docs/2-the-parts/1-simulator-and-drone.md): what the drone flies in and what controls it
+2. [Laser scanner](docs/2-the-parts/2-laser-scanner.md): how the drone measures the room
+3. [Motion tracking](docs/2-the-parts/3-motion-tracking.md): how it knows how far it has moved
+4. [Map building](docs/2-the-parts/4-map-building.md): how scans become a map
+5. [Flying from code](docs/2-the-parts/5-flying-from-code.md): how a program controls the drone
 
 **Level 3: the full detail**
 
-- [What the launcher does](docs/3-under-the-hood/launcher.md)
-- [Topics and frames](docs/3-under-the-hood/topics-and-frames.md)
-- [The self-flying attempt](docs/3-under-the-hood/self-flying-attempt.md)
-- [Rebuild from scratch](docs/3-under-the-hood/rebuild-from-scratch.md)
+1. [What the launcher does](docs/3-under-the-hood/1-launcher.md)
+2. [Topics and frames](docs/3-under-the-hood/2-topics-and-frames.md)
+3. [The self-flying attempt](docs/3-under-the-hood/3-self-flying-attempt.md)
+4. [Rebuild from scratch](docs/3-under-the-hood/4-rebuild-from-scratch.md)
 
 **Reference**
 

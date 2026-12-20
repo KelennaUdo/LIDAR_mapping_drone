@@ -13,7 +13,7 @@ Find the message or the problem you see.
 | `Docker image not found` | The image PX4 runs in is not on this computer | `./docker/px4/build_image.sh` with the drive connected |
 | `Docker container name is already in use` | The last session did not close fully | `./scripts/px4_workspace.sh disconnect`, then connect again |
 | `KISS-ICP is already running` or `RTAB-Map is already running` | A program was left over | Run the stop command printed in the message |
-| `Project install setup not found` | Your code has not been built | Follow [step 6 of the rebuild guide](../3-under-the-hood/rebuild-from-scratch.md#6-build-this-project) |
+| `Project install setup not found` | Your code has not been built | Follow [step 6 of the rebuild guide](../3-under-the-hood/4-rebuild-from-scratch.md#6-build-this-project) |
 | It asks for a password | Docker and the drive need admin rights | Type your computer password. This is normal |
 
 ## Flying
@@ -33,7 +33,7 @@ Find the message or the problem you see.
 | RViz is empty | Are scans arriving? `ros2 topic hz /x500/lidar/points` should show about 10 |
 | The map stops early | Look at the end of `/tmp/px4-rtabmap.log` |
 
-Other logs are listed in [the launcher guide](../3-under-the-hood/launcher.md#logs).
+Other logs are listed in [the launcher guide](../3-under-the-hood/1-launcher.md#logs).
 
 ## Disconnecting
 

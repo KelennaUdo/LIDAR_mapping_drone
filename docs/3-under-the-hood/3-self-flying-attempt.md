@@ -31,4 +31,4 @@ found.
 | Draw the route before flying it | A wrong line on the screen is easier to fix than a wrong flight |
 
 The steps for the new version are in
-[Where we are](../1-start-here/where-we-are.md#what-to-do-next).
+[Where we are](../1-start-here/2-where-we-are.md#what-to-do-next).

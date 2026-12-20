@@ -1,6 +1,6 @@
 # KISS-ICP and PX4 Odometry Comparison
 
-[← README](../../README.md) · [Motion tracking](../../docs/2-the-parts/motion-tracking.md)
+[← README](../../README.md) · [Motion tracking](../../docs/2-the-parts/3-motion-tracking.md)
 
 This developer tool compares the position trajectory estimated by KISS-ICP
 with the position trajectory estimated by PX4. It does not command the drone,

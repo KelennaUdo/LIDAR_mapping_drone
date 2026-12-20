@@ -13,29 +13,29 @@
 <text x="150.0" y="162.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">I am new, or coming back</text>
 <polyline points="150,178 150,200" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
 <rect x="30" y="202" width="240" height="190" rx="12" fill="#FFFFFF" stroke="#2E7D4F" stroke-width="1.5"/>
-<text x="52" y="232" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• How it works</text>
-<text x="52" y="259" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• Where we are</text>
-<text x="52" y="286" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• Fly it</text>
+<text x="52" y="232" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">1. How it works</text>
+<text x="52" y="259" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">2. Where we are</text>
+<text x="52" y="286" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">3. Fly it</text>
 <text x="150" y="380" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">5 minutes each</text>
 <rect x="320" y="118" width="240" height="58" rx="10" fill="#E7F0FB" stroke="#2F6DB5" stroke-width="1.5"/>
 <text x="440.0" y="143.0" font-size="15" font-weight="600" fill="#1D4A80" text-anchor="middle">Level 2</text>
 <text x="440.0" y="162.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">I want to understand a part</text>
 <polyline points="440,178 440,200" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
 <rect x="320" y="202" width="240" height="190" rx="12" fill="#FFFFFF" stroke="#2F6DB5" stroke-width="1.5"/>
-<text x="342" y="232" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• Simulator and drone</text>
-<text x="342" y="259" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• Laser scanner</text>
-<text x="342" y="286" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• Motion tracking</text>
-<text x="342" y="313" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• Map building</text>
-<text x="342" y="340" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• Flying from code</text>
+<text x="342" y="232" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">1. Simulator and drone</text>
+<text x="342" y="259" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">2. Laser scanner</text>
+<text x="342" y="286" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">3. Motion tracking</text>
+<text x="342" y="313" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">4. Map building</text>
+<text x="342" y="340" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">5. Flying from code</text>
 <text x="440" y="380" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">one part per guide</text>
 <rect x="610" y="118" width="240" height="58" rx="10" fill="#F0EBFA" stroke="#6B4FB0" stroke-width="1.5"/>
 <text x="730.0" y="143.0" font-size="15" font-weight="600" fill="#46327A" text-anchor="middle">Level 3</text>
 <text x="730.0" y="162.0" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">I am changing or fixing it</text>
 <polyline points="730,178 730,200" fill="none" stroke="#5B6570" stroke-width="2" marker-end="url(#a)"/>
 <rect x="610" y="202" width="240" height="190" rx="12" fill="#FFFFFF" stroke="#6B4FB0" stroke-width="1.5"/>
-<text x="632" y="232" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• What the launcher does</text>
-<text x="632" y="259" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• Topics and frames</text>
-<text x="632" y="286" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• Self-flying attempt</text>
-<text x="632" y="313" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">• Rebuild from scratch</text>
+<text x="632" y="232" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">1. What the launcher does</text>
+<text x="632" y="259" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">2. Topics and frames</text>
+<text x="632" y="286" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">3. Self-flying attempt</text>
+<text x="632" y="313" font-size="14.5" font-weight="400" fill="#2B3138" text-anchor="start">4. Rebuild from scratch</text>
 <text x="730" y="380" font-size="13" font-weight="400" fill="#4A525B" text-anchor="middle">the full detail</text>
 </svg>

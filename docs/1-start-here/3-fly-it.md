@@ -76,7 +76,7 @@ should see the map grow in RViz.
 ```
 
 Want to look at the map again? See
-[opening a saved map](../2-the-parts/map-building.md#open-a-saved-map). Do it
+[opening a saved map](../2-the-parts/4-map-building.md#open-a-saved-map). Do it
 before you disconnect the drive, because the maps are stored there.
 
 ## If something goes wrong

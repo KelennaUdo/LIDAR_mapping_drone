@@ -78,4 +78,4 @@ They are in [`rtabmap.yaml`](../../src/px4_sitl_bringup/config/rtabmap.yaml),
 with a comment above each group. Leave them alone unless you can point to a
 problem in the map that blocks the next stage.
 
-**Next part:** [Flying from code](flying-from-code.md)
+**Next part:** [Flying from code](5-flying-from-code.md)

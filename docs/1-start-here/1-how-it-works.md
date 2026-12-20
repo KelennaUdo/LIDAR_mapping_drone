@@ -70,4 +70,4 @@ does not use ROS 2 directly.
 | QGroundControl | The window that shows the drone's status |
 | RViz | The window that shows the scans and the map |
 
-**Next:** [Where we are](where-we-are.md)
+**Next:** [Where we are](2-where-we-are.md)

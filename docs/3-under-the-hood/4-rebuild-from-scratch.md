@@ -3,7 +3,7 @@
 [← README](../../README.md) · Level 3 · the full detail
 
 You only need this page for a **new computer or a new drive**. If the project
-already runs, go to [Fly it](../1-start-here/fly-it.md).
+already runs, go to [Fly it](../1-start-here/3-fly-it.md).
 
 ![The six steps, in order](../diagrams/18-rebuild-order.svg)
 
@@ -111,4 +111,4 @@ colcon build --symlink-install
 ```
 
 Success ends with `Summary: 2 packages finished`. Then
-[fly it](../1-start-here/fly-it.md).
+[fly it](../1-start-here/3-fly-it.md).

@@ -65,4 +65,4 @@ ros2 topic hz /x500/lidar/points
 
 You should see a rate close to 10.
 
-**Next part:** [Motion tracking](motion-tracking.md)
+**Next part:** [Motion tracking](3-motion-tracking.md)

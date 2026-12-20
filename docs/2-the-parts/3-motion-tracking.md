@@ -34,7 +34,7 @@ The trail is the path KISS-ICP thinks the laser took.
 
 KISS-ICP keeps a small map too, but only to line up the next scan. It is
 forgotten when the program stops. The map you keep is made by
-[RTAB-Map](map-building.md).
+[RTAB-Map](4-map-building.md).
 
 ## Can we trust it?
 
@@ -78,4 +78,4 @@ is therefore still there in the next, and new errors are added to it. Over a lon
 flight the estimated position moves away from the true one. This is called
 **drift**. RTAB-Map corrects it, as the next part explains.
 
-**Next part:** [Map building](map-building.md)
+**Next part:** [Map building](4-map-building.md)
